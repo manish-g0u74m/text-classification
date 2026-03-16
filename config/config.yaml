@@ -1,0 +1,25 @@
+task: "cola"
+
+model_checkpoint: "distilbert-base-uncased"
+
+# data directories
+raw_data_dir: "data/raw-data"
+processed_data_dir: "data/processed-data"
+
+# mlflow 
+mlflow_tracking_uri: "http://localhost:5000"
+mlflow_experiment_name: "grammar-classifier"
+
+# model output
+model_dir: "models"
+model_version: "v1.0"
+
+# training parameters
+batch_size: 4
+num_train_epochs: 4
+learning_rate: 3.661097478686427e-05
+weight_decay: 0.01
+seed: 12
+
+# hyperparameter 
+num_trials: 10

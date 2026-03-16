@@ -1,0 +1,15 @@
+transformers>=4.11.0
+transformers[torch]
+datasets
+evaluate
+accelerate>=1.1.0
+optuna
+scikit-learn
+pyyaml
+pandas
+huggingface_hub
+boto3
+dvc
+dvc-s3
+mlflow
+mlflow.pytorch

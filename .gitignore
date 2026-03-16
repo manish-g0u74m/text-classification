@@ -1,0 +1,6 @@
+.venv
+data/*
+models/*
+src/__pycache__
+mlflow.db
+mlartifacts/
